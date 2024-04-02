@@ -4,13 +4,13 @@ O sistema conta com um CRUD de atividades, sendo o principal responsável por is
 * Membros responsáveis pela atividade(select):
    - validar se foi selecionado ao menos 1 usuário válido.
 * Data a ser realizada (input date):
- - validar se a data não é retroativa, só serão permitidas datas atuais e futuras.
+  - validar se a data não é retroativa, só serão permitidas datas atuais e futuras.
 * Título e descrição (input text);
- - validar se há algo no campo título e mais de 10 caracteres na descrição.
+  - validar se há algo no campo título e mais de 10 caracteres na descrição.
 * Anexos (input file);
- - validar se o tipo é png ou jpeg.
+  - validar se o tipo é png ou jpeg.
 * Status da atividade (input radio).
- - no momento da criação será setado um valor default "Em aberto", no edit será verificado se é "Em aberto", "Em andamento", "Finalizada"
+  - no momento da criação será setado um valor default "Em aberto", no edit será verificado se é "Em aberto", "Em andamento", "Finalizada"
 
 Na perspectiva do admin, os campos supracitados serão utilizados tanto para create quanto para edit. O admin também poderá visualizar todas as atividades e excluir qualquer atividade(independente de qualquer que seja o estado da atividade).
 Na perspectiva do usuário, ele poderá apenas visualizar as atividades destinadas a ele e alterar o status da atividade entre "Em aberto", "Em andamento" ou "Finalizada".
