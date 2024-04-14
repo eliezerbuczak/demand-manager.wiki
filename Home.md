@@ -1,3 +1,3 @@
 [Descrição Geral Projeto](https://github.com/eliezerbuczak/demand-manager/wiki/Descri%C3%A7%C3%A3o-Geral-Projeto)
 
-[Vídeo Aprsetação Projeto](https://github.com/eliezerbuczak/demand-manager/wiki/V%C3%ADdeo-Apresenta%C3%A7%C3%A3o-Projeto)
+[Vídeo Apresentação Projeto](https://github.com/eliezerbuczak/demand-manager/wiki/V%C3%ADdeo-Apresenta%C3%A7%C3%A3o-Projeto)
